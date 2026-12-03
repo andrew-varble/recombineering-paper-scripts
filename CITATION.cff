@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use these scripts, please cite the associated manuscript (below)."
+title: "Phage recombineering cassette screen — analysis scripts"
+abstract: >-
+  Bioinformatic scripts for the synteny-based screen used to identify phage
+  Gam / single-strand annealing recombinase (SSAP) / SSB recombineering
+  cassettes in Staphylococcus.
+type: software
+authors:
+  - given-names: Andrew
+    family-names: Varble
+    affiliation: University of Rochester Medical Center
+  - given-names: Pascal
+    family-names: Maguin
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/andrew-varble/recombineering-paper-scripts"
+preferred-citation:
+  type: article
+  title: "A Staphylococcus phage recombination cassette that enables recombineering across distant bacteria"
+  authors:
+    - given-names: Pascal
+      family-names: Maguin
+    - given-names: Maedeh
+      family-names: Aghahosseini
+    - given-names: Maj
+      family-names: Brodmann
+    - given-names: Victor
+      family-names: Chen
+    - given-names: Jeff
+      family-names: Zhu
+    - given-names: Karolina
+      family-names: Szenkiel
+    - given-names: Luciano A.
+      family-names: Marraffini
+    - given-names: Andrew
+      family-names: Varble
+  year: 2026
+  journal: bioRxiv
+  doi: "10.64898/2026.10.30.761037"
+  url: "https://www.biorxiv.org/content/10.64898/2026.10.30.761037v1"
+  notes: Preprint
